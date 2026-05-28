@@ -15,8 +15,7 @@
 
 <p align="center">
   <b>A community resource for studying and evaluating Skill Retrieval Augmentation (SRA).</b><br><br>
-  This repository releases SRA-Bench and SR-Agents, providing data, baselines, and evaluation pipelines for research on retrieval-based skill augmentation in LLM agents.<br><br>
-  ⭐ If you find this resource useful, we would be truly grateful if you could star this repo and cite our paper~
+  This repository releases SRA-Bench and SR-Agents, providing data, baselines, and evaluation pipelines for research on retrieval-based skill augmentation in LLM agents.
 </p>
 
 
@@ -76,25 +75,6 @@ A research toolkit and baseline family for building and evaluating skill-retriev
 - Support for OpenAI-compatible endpoints, including hosted APIs, vLLM, SGLang, Ollama, and local model servers.
 
 ---
-
-## ⭐ Star and cite
-
-If you find **SRA-Bench** useful, or if any findings in our paper help your research, we would be truly grateful if you could:
-
-⭐ star this repository to help more researchers discover this resource;  
-📌 cite our paper in your work.
-
-Your support really means a lot to us!
-
-```bibtex
-@article{anonymous2026sra,
-  title={Skill Retrieval Augmentation for Agentic AI},
-  author={Anonymous},
-  year={2026},
-  note={Under review}
-}
-```
-
 
 ## Install
 
@@ -422,22 +402,4 @@ data/bench/
 ## License
 
 See [LICENSE](LICENSE).
-
-## ⭐ Star and cite
-
-If you find **SRA-Bench** useful, or if any findings in our paper help your research, we would be truly grateful if you could:
-
-⭐ star this repository to help more researchers discover this resource;  
-📌 cite our paper in your work.
-
-Your support really means a lot to us!
-
-```bibtex
-@article{anonymous2026sra,
-  title={Skill Retrieval Augmentation for Agentic AI},
-  author={Anonymous},
-  year={2026},
-  note={Under review}
-}
-```
 
